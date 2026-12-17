@@ -2,15 +2,15 @@ from pathlib import Path
 
 ENTRY = """Vanilla Coffee Simmer Pot
 
-Scent: warm vanilla and toasted coffee with a soft cinnamon edge.
+Scent: warm vanilla and toasted coffee with cinnamon and orange peel, like a quiet cafe.
 
-You need 3 cups of water, 2 tablespoons of ground coffee, 1 tablespoon of vanilla extract, 1 cinnamon stick, 1 tablespoon of brown sugar, and the peel of half an orange.
+You need 3 cups of water, 2 tablespoons of ground coffee, 1 tablespoon of vanilla extract, 1 cinnamon stick, 1 tablespoon of brown sugar, and the peel of half an orange, in a 1 litre saucepan.
 
-1. Put the water, coffee, cinnamon, sugar, and orange peel in a small saucepan.
-2. Stir in the vanilla and set the pan over low heat.
-3. Bring it to a gentle simmer, not a rolling boil.
-4. Hold it there for 45 minutes and add a splash of water if the pan looks dry.
-5. Turn off the heat and let the pan cool fully before you pour it out.
+1. Add the water, coffee, cinnamon, sugar, and peel to the pan.
+2. Stir in the vanilla and set the pan over the lowest heat.
+3. Bring it to a gentle simmer, never a rolling boil.
+4. Keep it there for 45 minutes, adding water when the level drops by a third.
+5. Turn off the heat and let the pan cool before you pour it out.
 
 Keep the pan in the kitchen and never leave it unwatched."""
 
